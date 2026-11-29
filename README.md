@@ -8,10 +8,10 @@ I have a flair for coding and database management. I thrive on tackling complex 
 - Major in Web development, UI/UX
 
 ## 📜 Certifications
-- TESDA Computer Systems Servicing (CSS) NC II | National Certificate II
+- TESDA Computer Systems Servicing (CSS) NC II | National Certificate II | 2024 | [https://drive.google.com/file/d/1TUXNCvbS8f7iyCEPuk0WAHMbVIKXMuAq/view?usp=drive_link]
 
 ## 🎤 Seminars & Trainings
-- AI-TECH FORWARD: ADVANCING INNOVATION ACROSS ENGINEERING, INFORMATION TECHNOLOGY, & MANAGEMENT SYSTEMS | PUP Sta. Mesa | 2026
+- AI-TECH FORWARD: ADVANCING INNOVATION ACROSS ENGINEERING, INFORMATION TECHNOLOGY, & MANAGEMENT SYSTEMS | PUP Sta. Mesa | 2026 |
 - CERTIFICATE OF PARTICIPATION IN BASIC WEB DEVELOPMENT WORKSHOP | Zuitt Coding Bootcamp | 2025
 - CERTIFICATE OF PARTICIPATION IN DATA VISUALIZATION | Zuitt Coding Bootcamp | 2025
 

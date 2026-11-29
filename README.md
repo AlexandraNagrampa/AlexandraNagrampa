@@ -11,9 +11,9 @@ I have a flair for coding and database management. I thrive on tackling complex 
 - TESDA Computer Systems Servicing (CSS) NC II | National Certificate II | 2024 | [https://drive.google.com/file/d/1TUXNCvbS8f7iyCEPuk0WAHMbVIKXMuAq/view?usp=drive_link]
 
 ## 🎤 Seminars & Trainings
-- AI-TECH FORWARD: ADVANCING INNOVATION ACROSS ENGINEERING, INFORMATION TECHNOLOGY, & MANAGEMENT SYSTEMS | PUP Sta. Mesa | 2026 |
-- CERTIFICATE OF PARTICIPATION IN BASIC WEB DEVELOPMENT WORKSHOP | Zuitt Coding Bootcamp | 2025
-- CERTIFICATE OF PARTICIPATION IN DATA VISUALIZATION | Zuitt Coding Bootcamp | 2025
+- AI-TECH FORWARD: ADVANCING INNOVATION ACROSS ENGINEERING, INFORMATION TECHNOLOGY, & MANAGEMENT SYSTEMS | PUP Sta. Mesa | 2026 | [https://drive.google.com/file/d/1g9VcBmxHE1Fws5ndAcBBxCgcZIn1GJ51/view?usp=sharing]
+- CERTIFICATE OF PARTICIPATION IN BASIC WEB DEVELOPMENT WORKSHOP | Zuitt Coding Bootcamp | 2025 | [https://drive.google.com/file/d/17207ZE5xL18pzx9RkjPLtibQiYLo7OlM/view?usp=sharing]
+- CERTIFICATE OF PARTICIPATION IN DATA VISUALIZATION | Zuitt Coding Bootcamp | 2025 | [https://drive.google.com/file/d/1e_Jg1eFYz6E4QQ9YMQU1NZBzhdNQ0bAT/view?usp=sharing]
 
 ## 🛠️ Skill Sets
 - **Programming:** Python, Java, JavaScript

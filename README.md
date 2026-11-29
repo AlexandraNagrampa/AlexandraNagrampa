@@ -1,5 +1,5 @@
 # Hi, I'm Alexandra Nagrampa 👋
-<img width="1920" height="2560" alt="6165516392426314575" src="https://github.com/user-attachments/assets/ad97a077-e198-47fe-9d08-3bc14a024a0d" />
+![Uploading image.png…]()
 
 I have a flair for coding and database management. I thrive on tackling complex problems and crafting elegant solutions, with a passion for UI/UX design. My journey in tech started when I enrolled in the BS Information Technology program.
 

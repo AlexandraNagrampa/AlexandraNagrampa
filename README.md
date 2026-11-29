@@ -1,11 +1,12 @@
 # Hi, I'm Alexandra Nagrampa 👋
 <img width="245" height="250" alt="Screenshot 2026-11-29 193728" src="https://github.com/user-attachments/assets/acef1119-6b0c-4ae7-9741-b946f8fa7cc1" />
 
+
 I have a flair for coding and database management. I thrive on tackling complex problems and crafting elegant solutions, with a passion for UI/UX design. My journey in tech started when I enrolled in the BS Information Technology program.
 
 🎓 Education
 - **Diploma in Information Technology**, PUP Sta. Mesa - 2023 - 2026 Graduate
-- **Bachelor in Information Technology**, New Era University Quezon City - 2026 - 2028
+- **Bachelor of Science in Information Technology**, New Era University Quezon City - 2026 - 2028
 - Major in Web development, UI/UX
 
 ## 📜 Certifications

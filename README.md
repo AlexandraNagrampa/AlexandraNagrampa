@@ -7,7 +7,7 @@ I have a flair for coding and database management. I thrive on tackling complex 
 🎓 Education
 - **Diploma in Information Technology**, PUP Sta. Mesa - 2023 - 2026 Graduate
 - **Bachelor of Science in Information Technology**, New Era University Quezon City - 2026 - 2028
-- Major in Web development, UI/UX
+- Major in Web development, UI/UX | Portfolio: https://fox-7whczc.my.canva.site/alexandranagrampa-portfolio 
 
 ## 📜 Certifications
 - TESDA Computer Systems Servicing (CSS) NC II | National Certificate II | 2024 | [https://drive.google.com/file/d/1TUXNCvbS8f7iyCEPuk0WAHMbVIKXMuAq/view?usp=drive_link]
